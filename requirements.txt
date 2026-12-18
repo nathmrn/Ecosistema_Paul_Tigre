@@ -1,0 +1,14 @@
+streamlit
+numpy
+pandas
+matplotlib
+plotly
+scipy
+sympy
+openpyxl
+fpdf2
+python-docx
+ezdxf
+shapely
+anastruct
+scikit-learn
